@@ -75,6 +75,10 @@ No. Rules apply on the front end only.
 
 1. The rule table: remove a handle on the pages that do not need it.
 
+== Privacy ==
+
+Pagelean stores its settings and a list of script and style handles seen while a logged-in administrator browses the front end in your WordPress database; it stores no visitor data, sets no cookies and sends nothing off-site. Full details: [plogins.com/pagelean/privacy/](https://plogins.com/pagelean/privacy/)
+
 == Changelog ==
 
 = 1.2.4 =

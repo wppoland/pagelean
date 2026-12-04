@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-23T12:09:20+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:47+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: pagelean\n"
@@ -217,3 +217,9 @@ msgid "%d handle recorded from your front-end pages is suggested as you type. Vi
 msgid_plural "%d handles recorded from your front-end pages are suggested as you type. Visit more pages to add more."
 msgstr[0] ""
 msgstr[1] ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/SettingsPage.php:370
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
