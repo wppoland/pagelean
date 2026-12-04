@@ -34,6 +34,7 @@ final class SettingsPage implements HasHooks
         add_action('admin_post_' . self::ACTION, [$this, 'save']);
         add_action('admin_enqueue_scripts', [$this, 'assets']);
         add_action('admin_notices', [$this, 'testModeNotice']);
+        add_action('admin_init', [$this, 'addPrivacyPolicyContent']);
     }
 
     /**
@@ -351,5 +352,24 @@ final class SettingsPage implements HasHooks
             ));
         }
         echo '</p>';
+    }
+
+    /**
+     * Adds a pointer to the plugin's privacy notice to the Privacy Policy guide.
+     */
+    public function addPrivacyPolicyContent(): void
+    {
+        if (! function_exists('wp_add_privacy_policy_content')) {
+            return;
+        }
+
+        wp_add_privacy_policy_content(
+            'Pagelean - Conditional Script and Style Loading',
+            wp_kses_post(wpautop(sprintf(
+                /* translators: %s: link to the privacy notice */
+                __('What this plugin stores and sends is described at %s.', 'pagelean'),
+                '<a href="https://plogins.com/pagelean/privacy/">plogins.com/pagelean/privacy/</a>',
+            ))),
+        );
     }
 }
