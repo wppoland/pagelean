@@ -4,7 +4,7 @@ Tags: performance, scripts, optimization, unload css, dequeue
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,9 @@ No. Rules apply on the front end only.
 Pagelean stores its settings and a list of script and style handles seen while a logged-in administrator browses the front end in your WordPress database; it stores no visitor data, sets no cookies and sends nothing off-site. Full details: [plogins.com/pagelean/privacy/](https://plogins.com/pagelean/privacy/)
 
 == Changelog ==
+
+= 1.2.5 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.2.4 =
 * Plugins list shows a shortcut to the settings screen.
