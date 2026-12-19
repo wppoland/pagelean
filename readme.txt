@@ -33,6 +33,8 @@ It does not minify, combine or defer. It removes what you tell it to remove - no
 
 Pagelean is one of a family of small, focused WordPress and WooCommerce plugins by WPPoland. Learn more at [plogins.com](https://plogins.com/).
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Installation ==
 
 1. Upload the plugin to `/wp-content/plugins/pagelean`, or install it from the Plugins screen.
